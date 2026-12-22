@@ -1,6 +1,6 @@
 # design skills
 
-four reusable skills: dual-edge borders, lowercase small-caps markdown, web asset compression, and unsloppy prose.
+five reusable skills: dual-edge borders, lowercase small-caps markdown, web asset compression, unsloppy prose, and china app localisation.
 
 ## skills
 
@@ -10,6 +10,7 @@ four reusable skills: dual-edge borders, lowercase small-caps markdown, web asse
 | `markdown-small-caps/` | lowercase small-capitals prose for markdown docs while preserving code, paths, and identifiers |
 | `compress-web-assets/` | shrink oversized images, video, audio, fonts, documents, and other static assets; encode images to webp or avif with responsive sizes for faster pages |
 | `unsloppy-prose/` | edit prose to remove ai-sounding flags such as em dashes, buzzwords, filler transitions, and formulaic phrasing |
+| `china-app-localization/` | design and adapt app experiences for chinese users: qr-first payments, mini-app homepages, gifting and guanxi, bazaar-like commerce, non-text search, rich media, merchant trust, and social commerce |
 
 ## previews
 
@@ -36,6 +37,8 @@ four reusable skills: dual-edge borders, lowercase small-caps markdown, web asse
 - `unsloppy-prose/references/ai-tells.md` - catalog of ai tells, plain replacements, and before/after examples
 - `unsloppy-prose/scripts/check-slop.mjs` - prose scanner for suspicious punctuation, phrases, and patterns
 - `unsloppy-prose/screenshot.webp` - unsloppy prose skill preview
+- `china-app-localization/SKILL.md` - the china app localisation skill
+- `china-app-localization/references/principles.md` - the eight principles with cultural context, ui patterns, and anti-patterns
 
 ## install
 
@@ -50,9 +53,10 @@ cp -R "$SRC/dual-edge-borders" "$DEST/"
 cp -R "$SRC/markdown-small-caps" "$DEST/"
 cp -R "$SRC/compress-web-assets" "$DEST/"
 cp -R "$SRC/unsloppy-prose" "$DEST/"
+cp -R "$SRC/china-app-localization" "$DEST/"
 
-# verify: should print 4
-find "$DEST/dual-edge-borders" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" -maxdepth 1 -name SKILL.md | wc -l
+# verify: should print 5
+find "$DEST/dual-edge-borders" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" "$DEST/china-app-localization" -maxdepth 1 -name SKILL.md | wc -l
 ```
 
 | agent | global (all projects) | project-only |
@@ -66,6 +70,6 @@ opencode also auto-discovers `~/.claude/skills`, `~/.agents/skills`, `.claude/sk
 
 ### use
 
-- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@markdown-small-caps`, `@compress-web-assets`, or `@unsloppy-prose`.
+- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@markdown-small-caps`, `@compress-web-assets`, `@unsloppy-prose`, or `@china-app-localization`.
 - claude code: mention the skill name in the prompt.
-- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$markdown-small-caps`, `$compress-web-assets`, or `$unsloppy-prose` to invoke.
+- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$markdown-small-caps`, `$compress-web-assets`, `$unsloppy-prose`, or `$china-app-localization` to invoke.
