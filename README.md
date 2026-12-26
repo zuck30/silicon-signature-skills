@@ -1,12 +1,13 @@
 # design skills
 
-five reusable skills: dual-edge borders, lowercase small-caps markdown, web asset compression, unsloppy prose, and china app localisation.
+six reusable skills: dual-edge borders, liquid glass, lowercase small-caps markdown, web asset compression, unsloppy prose, and china app localisation.
 
 ## skills
 
 | skill | focus |
 | --- | --- |
 | `dual-edge-borders/` | a pair of thin hairline borders with a small gap on cards, panels, images, search bars, buttons, and tables |
+| `liquid-glass/` | liquid glass surfaces with real backdrop blur, lens refraction, vibrancy, tint, specular highlight, inner shadow, and press-to-scale motion |
 | `markdown-small-caps/` | lowercase small-capitals prose for markdown docs while preserving code, paths, and identifiers |
 | `compress-web-assets/` | shrink oversized images, video, audio, fonts, documents, and other static assets; encode images to webp or avif with responsive sizes for faster pages |
 | `unsloppy-prose/` | edit prose to remove ai-sounding flags such as em dashes, buzzwords, filler transitions, and formulaic phrasing |
@@ -17,6 +18,7 @@ five reusable skills: dual-edge borders, lowercase small-caps markdown, web asse
 | skill | preview |
 | --- | --- |
 | dual-edge-borders | <img src="./dual-edge-borders/screenshot.webp" width="320" alt="dual-edge-borders preview"> |
+| liquid-glass | <img src="./liquid-glass/screenshot.webp" width="320" alt="liquid-glass preview"> |
 | markdown-small-caps | <img src="./markdown-small-caps/screenshot.webp" width="320" alt="markdown-small-caps preview"> |
 | compress-web-assets | <img src="./compress-web-assets/screenshot.webp" width="320" alt="compress-web-assets preview"> |
 | unsloppy-prose | <img src="./unsloppy-prose/screenshot.webp" width="320" alt="unsloppy-prose preview"> |
@@ -26,6 +28,10 @@ five reusable skills: dual-edge borders, lowercase small-caps markdown, web asse
 - `dual-edge-borders/SKILL.md` - the dual-edge skill
 - `dual-edge-borders/references/tokens.css` - dual-edge css variables and utility classes
 - `dual-edge-borders/screenshot.webp` - dual-edge skill preview
+- `liquid-glass/SKILL.md` - the liquid glass skill
+- `liquid-glass/references/backdrop-compose.md` - compose backdrop api, effect parameters, component snippets, and platform requirements
+- `liquid-glass/references/web-css.md` - css tokens, refraction filter, component recipes, performance notes, and fallbacks
+- `liquid-glass/screenshot.webp` - liquid glass skill preview
 - `markdown-small-caps/SKILL.md` - the markdown small-caps skill
 - `markdown-small-caps/screenshot.webp` - markdown small-caps skill preview
 - `compress-web-assets/SKILL.md` - the asset compression skill
@@ -50,13 +56,14 @@ DEST="$HOME/.config/opencode/skills"  # change per agent, see the table below
 
 mkdir -p "$DEST"
 cp -R "$SRC/dual-edge-borders" "$DEST/"
+cp -R "$SRC/liquid-glass" "$DEST/"
 cp -R "$SRC/markdown-small-caps" "$DEST/"
 cp -R "$SRC/compress-web-assets" "$DEST/"
 cp -R "$SRC/unsloppy-prose" "$DEST/"
 cp -R "$SRC/china-app-localization" "$DEST/"
 
-# verify: should print 5
-find "$DEST/dual-edge-borders" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" "$DEST/china-app-localization" -maxdepth 1 -name SKILL.md | wc -l
+# verify: should print 6
+find "$DEST/dual-edge-borders" "$DEST/liquid-glass" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" "$DEST/china-app-localization" -maxdepth 1 -name SKILL.md | wc -l
 ```
 
 | agent | global (all projects) | project-only |
@@ -70,6 +77,6 @@ opencode also auto-discovers `~/.claude/skills`, `~/.agents/skills`, `.claude/sk
 
 ### use
 
-- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@markdown-small-caps`, `@compress-web-assets`, `@unsloppy-prose`, or `@china-app-localization`.
+- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@liquid-glass`, `@markdown-small-caps`, `@compress-web-assets`, `@unsloppy-prose`, or `@china-app-localization`.
 - claude code: mention the skill name in the prompt.
-- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$markdown-small-caps`, `$compress-web-assets`, `$unsloppy-prose`, or `$china-app-localization` to invoke.
+- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$liquid-glass`, `$markdown-small-caps`, `$compress-web-assets`, `$unsloppy-prose`, or `$china-app-localization` to invoke.
