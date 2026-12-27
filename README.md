@@ -1,6 +1,6 @@
 # design skills
 
-six reusable skills: dual-edge borders, liquid glass, lowercase small-caps markdown, web asset compression, unsloppy prose, and china app localisation.
+reusable design, writing, and localisation skills for ai coding agents. see the skills table below.
 
 ## skills
 
