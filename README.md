@@ -12,6 +12,7 @@ reusable design, writing, and localisation skills for ai coding agents. see the 
 | `compress-web-assets/` | shrink oversized images, video, audio, fonts, documents, and other static assets; encode images to webp or avif with responsive sizes for faster pages |
 | `unsloppy-prose/` | edit prose to remove ai-sounding flags such as em dashes, buzzwords, filler transitions, and formulaic phrasing |
 | `china-app-localization/` | design and adapt app experiences for chinese users: qr-first payments, mini-app homepages, gifting and guanxi, bazaar-like commerce, non-text search, rich media, merchant trust, and social commerce |
+| `inline-svg-artworks/` | artful inline svg illustrations: crafted flat device and desk artworks with transparent canvases, replacing photos and generic gradient art |
 
 ## previews
 
@@ -22,6 +23,7 @@ reusable design, writing, and localisation skills for ai coding agents. see the 
 | markdown-small-caps | <img src="./markdown-small-caps/screenshot.webp" width="320" alt="markdown-small-caps preview"> |
 | compress-web-assets | <img src="./compress-web-assets/screenshot.webp" width="320" alt="compress-web-assets preview"> |
 | unsloppy-prose | <img src="./unsloppy-prose/screenshot.webp" width="320" alt="unsloppy-prose preview"> |
+| inline-svg-artworks | <img src="./inline-svg-artworks/screenshot.webp" width="320" alt="inline-svg-artworks preview"> |
 
 ## contents
 
@@ -45,6 +47,12 @@ reusable design, writing, and localisation skills for ai coding agents. see the 
 - `unsloppy-prose/screenshot.webp` - unsloppy prose skill preview
 - `china-app-localization/SKILL.md` - the china app localisation skill
 - `china-app-localization/references/principles.md` - the eight principles with cultural context, ui patterns, and anti-patterns
+- `inline-svg-artworks/SKILL.md` - the inline svg artwork skill
+- `inline-svg-artworks/references/anatomy.md` - layers, device geometry, screen ui, details, and id namespacing
+- `inline-svg-artworks/references/recipes.md` - worked recipes for five artwork types
+- `inline-svg-artworks/examples/` - five complete svg artworks to copy and adapt
+- `inline-svg-artworks/scripts/check-svg.mjs` - structural and slop checks for inline svg artworks
+- `inline-svg-artworks/screenshot.webp` - inline svg artwork skill preview
 
 ## install
 
@@ -61,9 +69,10 @@ cp -R "$SRC/markdown-small-caps" "$DEST/"
 cp -R "$SRC/compress-web-assets" "$DEST/"
 cp -R "$SRC/unsloppy-prose" "$DEST/"
 cp -R "$SRC/china-app-localization" "$DEST/"
+cp -R "$SRC/inline-svg-artworks" "$DEST/"
 
-# verify: should print 6
-find "$DEST/dual-edge-borders" "$DEST/liquid-glass" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" "$DEST/china-app-localization" -maxdepth 1 -name SKILL.md | wc -l
+# verify: should print 7
+find "$DEST/dual-edge-borders" "$DEST/liquid-glass" "$DEST/markdown-small-caps" "$DEST/compress-web-assets" "$DEST/unsloppy-prose" "$DEST/china-app-localization" "$DEST/inline-svg-artworks" -maxdepth 1 -name SKILL.md | wc -l
 ```
 
 | agent | global (all projects) | project-only |
@@ -77,6 +86,6 @@ opencode also auto-discovers `~/.claude/skills`, `~/.agents/skills`, `.claude/sk
 
 ### use
 
-- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@liquid-glass`, `@markdown-small-caps`, `@compress-web-assets`, `@unsloppy-prose`, or `@china-app-localization`.
+- opencode: skills load automatically from their descriptions, or mention `@dual-edge-borders`, `@liquid-glass`, `@markdown-small-caps`, `@compress-web-assets`, `@unsloppy-prose`, `@china-app-localization`, or `@inline-svg-artworks`.
 - claude code: mention the skill name in the prompt.
-- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$liquid-glass`, `$markdown-small-caps`, `$compress-web-assets`, `$unsloppy-prose`, or `$china-app-localization` to invoke.
+- codex: run `/skills` to list, or mention `$dual-edge-borders`, `$liquid-glass`, `$markdown-small-caps`, `$compress-web-assets`, `$unsloppy-prose`, `$china-app-localization`, or `$inline-svg-artworks` to invoke.

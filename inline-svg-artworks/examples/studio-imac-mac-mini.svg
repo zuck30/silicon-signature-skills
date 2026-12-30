@@ -1,0 +1,65 @@
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    
+    <linearGradient id="acB-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E87B0"/><stop offset="1" stop-color="#07465F"/></linearGradient>
+    <linearGradient id="acB-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDF3F6"/><stop offset="1" stop-color="#B6C8D4"/></linearGradient>
+  </defs>
+  
+  <circle cx="60" cy="90" r="46" fill="#F1C74F" opacity=".3"/>
+  <rect x="300" y="36" width="60" height="60" rx="12" fill="#88CBE4" opacity=".25" transform="rotate(18 330 66)"/>
+  <g fill="#07465F" opacity=".12">
+    <circle cx="28" cy="200" r="1.6"/><circle cx="52" cy="200" r="1.6"/><circle cx="76" cy="200" r="1.6"/>
+    <circle cx="28" cy="224" r="1.6"/><circle cx="52" cy="224" r="1.6"/><circle cx="76" cy="224" r="1.6"/>
+    <circle cx="324" cy="200" r="1.6"/><circle cx="348" cy="200" r="1.6"/><circle cx="372" cy="200" r="1.6"/>
+    <circle cx="324" cy="224" r="1.6"/><circle cx="348" cy="224" r="1.6"/><circle cx="372" cy="224" r="1.6"/>
+  </g>
+
+  <!-- desk -->
+  <ellipse cx="200" cy="342" rx="180" ry="16" fill="#07465F" opacity=".10"/>
+  <rect x="12" y="326" width="376" height="8" rx="4" fill="#A9C4D3"/>
+  <rect x="12" y="334" width="376" height="3" rx="1.5" fill="#7FA3B8" opacity=".7"/>
+
+  <!-- iMac -->
+  <rect x="52" y="42" width="296" height="196" rx="12" fill="#07465F"/>
+  <rect x="59" y="49" width="282" height="176" rx="5" fill="url(#acB-screen)"/>
+  <rect x="59" y="49" width="282" height="18" rx="5" fill="#FFFFFF" opacity=".14"/>
+  <circle cx="72" cy="58" r="2.6" fill="#F47D41"/><circle cx="82" cy="58" r="2.6" fill="#F1C74F"/><circle cx="92" cy="58" r="2.6" fill="#88CBE4"/>
+  <rect x="104" y="55" width="90" height="6" rx="3" fill="#FFFFFF" opacity=".4"/>
+  <!-- design tool side panel -->
+  <rect x="59" y="67" width="62" height="158" fill="#FFFFFF" opacity=".13"/>
+  <g fill="#FFFFFF" opacity=".6"><rect x="68" y="80" width="44" height="6" rx="3"/><rect x="68" y="96" width="34" height="5" rx="2.5"/><rect x="68" y="110" width="40" height="5" rx="2.5"/><rect x="68" y="124" width="28" height="5" rx="2.5"/></g>
+  <g fill="#88CBE4" opacity=".8"><rect x="68" y="146" width="18" height="18" rx="3"/><rect x="92" y="146" width="18" height="18" rx="3"/></g>
+  <rect x="68" y="176" width="44" height="6" rx="3" fill="#F1C74F" opacity=".8"/>
+  <!-- canvas -->
+  <rect x="134" y="80" width="194" height="130" rx="6" fill="#FFFFFF" opacity=".9"/>
+  <circle cx="231" cy="145" r="42" fill="#88CBE4" opacity=".55"/>
+  <path d="M134 180l48-34 40 22 38-42 68 54" fill="none" stroke="#0071A5" stroke-width="4" stroke-linejoin="round" opacity=".8"/>
+  <rect x="150" y="94" width="54" height="9" rx="4.5" fill="#07465F" opacity=".55"/>
+  <rect x="150" y="108" width="34" height="6" rx="3" fill="#07465F" opacity=".3"/>
+  <rect x="282" y="94" width="32" height="32" rx="6" fill="#F47D41" opacity=".9"/>
+  <circle cx="298" cy="180" r="12" fill="#F1C74F"/>
+  <!-- chin + stand -->
+  <rect x="52" y="225" width="296" height="13" fill="url(#acB-metal)"/>
+  <circle cx="200" cy="231" r="2.5" fill="#8FA6B4"/>
+  <rect x="186" y="238" width="28" height="42" fill="#C3D3DD"/>
+  <path d="M152 280h96l12 14H140z" fill="url(#acB-metal)"/>
+
+  <!-- Mac mini -->
+  <rect x="286" y="268" width="76" height="42" rx="7" fill="#DCE7ED" stroke="#9FB8C7" stroke-width="2"/>
+  <rect x="286" y="268" width="76" height="8" rx="4" fill="#F2F8FA"/>
+  <circle cx="324" cy="291" r="3" fill="#8FA6B4"/>
+  <rect x="292" y="304" width="64" height="6" rx="3" fill="#A9C4D3"/>
+
+  <!-- keyboard + trackpad -->
+  <rect x="88" y="296" width="132" height="26" rx="5" fill="#EDF4F7" stroke="#A9C4D3" stroke-width="2"/>
+  <g fill="#A9C4D3">
+    <rect x="95" y="302" width="10" height="5" rx="1.5"/><rect x="109" y="302" width="10" height="5" rx="1.5"/><rect x="123" y="302" width="10" height="5" rx="1.5"/><rect x="137" y="302" width="10" height="5" rx="1.5"/><rect x="151" y="302" width="10" height="5" rx="1.5"/><rect x="165" y="302" width="10" height="5" rx="1.5"/><rect x="179" y="302" width="10" height="5" rx="1.5"/><rect x="193" y="302" width="10" height="5" rx="1.5"/><rect x="207" y="302" width="6" height="5" rx="1.5"/>
+    <rect x="95" y="311" width="10" height="5" rx="1.5"/><rect x="109" y="311" width="10" height="5" rx="1.5"/><rect x="123" y="311" width="42" height="5" rx="1.5"/><rect x="169" y="311" width="10" height="5" rx="1.5"/><rect x="183" y="311" width="30" height="5" rx="1.5"/>
+  </g>
+  <rect x="228" y="296" width="30" height="24" rx="4" fill="#DCE9F0" stroke="#A9C4D3" stroke-width="2"/>
+  <path d="M270 300c14 0 18 10 18 14s-4 10-18 10" fill="none" stroke="#88CBE4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- sticky note -->
+  <rect x="30" y="250" width="40" height="40" rx="3" fill="#F1C74F" transform="rotate(-8 50 270)"/>
+  <g stroke="#B58A20" stroke-width="2" stroke-linecap="round"><path d="M38 262h22M38 270h22M38 278h14"/></g>
+</svg>
